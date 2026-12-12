@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:40:01+00:00",
+ "at": "2026-12-12T18:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -18,7 +18,7 @@
   "hill": {
    "name": "GridIronCourt (Hill)",
    "subscribers": 105,
-   "views": 79617,
+   "views": 79529,
    "videos": 56,
    "analytics": false
   }
@@ -148,7 +148,7 @@
    "yt_likes": 19,
    "yt_comments": 2,
    "tiktok": "7707688873865825550",
-   "tt_views": 6813,
+   "tt_views": 6814,
    "tt_likes": 139,
    "watch_min": 587,
    "avg_watch_s": 38,
@@ -163,7 +163,7 @@
    "posted": "2026-11-14 09:23",
    "youtube": "1IWcUJJNkZk",
    "privacy": "public",
-   "yt_views": 2158,
+   "yt_views": 2159,
    "yt_likes": 51,
    "yt_comments": 2,
    "tiktok": "7708062421922974990",
@@ -220,7 +220,7 @@
    "posted": "2026-11-17 09:23",
    "youtube": "5PEY86bshmM",
    "privacy": "public",
-   "yt_views": 16276,
+   "yt_views": 16277,
    "yt_likes": 346,
    "yt_comments": 14,
    "tiktok": "7709174117118840078",
@@ -319,7 +319,7 @@
    "yt_likes": 0,
    "yt_comments": 0,
    "tiktok": "7710997470796401934",
-   "tt_views": 822,
+   "tt_views": 823,
    "tt_likes": 9,
    "watch_min": 4,
    "avg_watch_s": 31,
@@ -376,7 +376,7 @@
    "yt_likes": 38,
    "yt_comments": 5,
    "tiktok": "7712112032417467661",
-   "tt_views": 6312,
+   "tt_views": 6313,
    "tt_likes": 176,
    "watch_min": 825,
    "avg_watch_s": 45,
@@ -395,7 +395,7 @@
    "yt_likes": 59,
    "yt_comments": 0,
    "tiktok": "7712481613510102286",
-   "tt_views": 6500,
+   "tt_views": 6501,
    "tt_likes": 117,
    "watch_min": 1207,
    "avg_watch_s": 49,
@@ -414,7 +414,7 @@
    "yt_likes": 42,
    "yt_comments": 2,
    "tiktok": "7712854224094203149",
-   "tt_views": 5842,
+   "tt_views": 5843,
    "tt_likes": 101,
    "watch_min": 751,
    "avg_watch_s": 46,
@@ -433,7 +433,7 @@
    "yt_likes": 23,
    "yt_comments": 3,
    "tiktok": "7713224894351199501",
-   "tt_views": 726,
+   "tt_views": 727,
    "tt_likes": 15,
    "watch_min": 302,
    "avg_watch_s": 23,
@@ -452,7 +452,7 @@
    "yt_likes": 14,
    "yt_comments": 1,
    "tiktok": "7713656105414511886",
-   "tt_views": 4927,
+   "tt_views": 4928,
    "tt_likes": 108,
    "watch_min": 420,
    "avg_watch_s": 34,
@@ -471,7 +471,7 @@
    "yt_likes": 17,
    "yt_comments": 1,
    "tiktok": "7714056658007215374",
-   "tt_views": 5243,
+   "tt_views": 5244,
    "tt_likes": 90,
    "watch_min": 584,
    "avg_watch_s": 43,
@@ -490,7 +490,7 @@
    "yt_likes": 21,
    "yt_comments": 2,
    "tiktok": "7714752647382732045",
-   "tt_views": 5837,
+   "tt_views": 5838,
    "tt_likes": 67,
    "watch_min": 711,
    "avg_watch_s": 47,
@@ -509,7 +509,7 @@
    "yt_likes": 28,
    "yt_comments": 4,
    "tiktok": "7715451351924313357",
-   "tt_views": 2853,
+   "tt_views": 2855,
    "tt_likes": 56,
    "watch_min": 562,
    "avg_watch_s": 36,
@@ -528,7 +528,7 @@
    "yt_likes": 3,
    "yt_comments": 1,
    "tiktok": "7717068749966183694",
-   "tt_views": 238,
+   "tt_views": 241,
    "tt_likes": 4,
    "watch_min": 46,
    "avg_watch_s": 15,
@@ -1111,7 +1111,7 @@
    "yt_likes": 16,
    "yt_comments": 0,
    "tiktok": "7715457007930723598",
-   "tt_views": 785,
+   "tt_views": 786,
    "tt_likes": 29,
    "watch_min": 434,
    "avg_watch_s": 34,
@@ -1206,7 +1206,7 @@
    "yt_likes": 16,
    "yt_comments": 0,
    "tiktok": "7717682527179214093",
-   "tt_views": 1157,
+   "tt_views": 1161,
    "tt_likes": 38
   },
   {
@@ -1219,7 +1219,7 @@
    "yt_likes": 14,
    "yt_comments": 0,
    "tiktok": "7718053159234440461",
-   "tt_views": 1310,
+   "tt_views": 1311,
    "tt_likes": 52
   },
   {
@@ -1228,11 +1228,11 @@
    "posted": "2026-12-12 07:53",
    "youtube": "gHz0Uyy0BpY",
    "privacy": "public",
-   "yt_views": 732,
+   "yt_views": 755,
    "yt_likes": 18,
    "yt_comments": 2,
    "tiktok": "7718425187980446989",
-   "tt_views": 312,
+   "tt_views": 318,
    "tt_likes": 17
   },
   {
@@ -1609,8 +1609,8 @@
    "yt_likes": 407,
    "yt_comments": 19,
    "tiktok": "7716944544373148959",
-   "tt_views": 444,
-   "tt_likes": 49
+   "tt_views": 449,
+   "tt_likes": 50
   }
  ]
 }
