@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T07:40:01+00:00",
+ "at": "2026-12-13T08:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -18,7 +18,7 @@
   "hill": {
    "name": "GridIronCourt (Hill)",
    "subscribers": 105,
-   "views": 79617,
+   "views": 79635,
    "videos": 56,
    "analytics": false
   }
@@ -148,7 +148,7 @@
    "yt_likes": 19,
    "yt_comments": 2,
    "tiktok": "7707688873865825550",
-   "tt_views": 6823,
+   "tt_views": 6825,
    "tt_likes": 139,
    "watch_min": 587,
    "avg_watch_s": 38,
@@ -168,7 +168,7 @@
    "yt_comments": 2,
    "tiktok": "7708062421922974990",
    "tt_views": 18800,
-   "tt_likes": 428,
+   "tt_likes": 429,
    "watch_min": 854,
    "avg_watch_s": 37,
    "avg_pct": 37.43,
@@ -205,8 +205,8 @@
    "yt_likes": 46,
    "yt_comments": 2,
    "tiktok": "7708806650769067294",
-   "tt_views": 45900,
-   "tt_likes": 1662,
+   "tt_views": 46000,
+   "tt_likes": 1663,
    "watch_min": 639,
    "avg_watch_s": 38,
    "avg_pct": 40.37,
@@ -282,7 +282,7 @@
    "yt_comments": 6,
    "tiktok": "7710260526835682573",
    "tt_views": 21700,
-   "tt_likes": 577,
+   "tt_likes": 579,
    "watch_min": 2167,
    "avg_watch_s": 44,
    "avg_pct": 44.12,
@@ -338,7 +338,7 @@
    "yt_likes": 29,
    "yt_comments": 0,
    "tiktok": "7711426751754243342",
-   "tt_views": 368,
+   "tt_views": 369,
    "tt_likes": 4,
    "watch_min": 341,
    "avg_watch_s": 24,
@@ -395,7 +395,7 @@
    "yt_likes": 59,
    "yt_comments": 0,
    "tiktok": "7712481613510102286",
-   "tt_views": 6512,
+   "tt_views": 6513,
    "tt_likes": 117,
    "watch_min": 1207,
    "avg_watch_s": 49,
@@ -547,7 +547,7 @@
    "yt_likes": 2,
    "yt_comments": 0,
    "tiktok": "7717680395889741069",
-   "tt_views": 336,
+   "tt_views": 338,
    "tt_likes": 10,
    "watch_min": 45,
    "avg_watch_s": 17,
@@ -1117,7 +1117,7 @@
    "yt_likes": 16,
    "yt_comments": 0,
    "tiktok": "7715457007930723598",
-   "tt_views": 824,
+   "tt_views": 826,
    "tt_likes": 30,
    "watch_min": 434,
    "avg_watch_s": 34,
@@ -1208,7 +1208,7 @@
    "posted": "2026-12-10 07:53",
    "youtube": "u2dKsKRu5aY",
    "privacy": "public",
-   "yt_views": 1146,
+   "yt_views": 1149,
    "yt_likes": 18,
    "yt_comments": 0,
    "tiktok": "7717682527179214093",
@@ -1231,7 +1231,7 @@
    "yt_likes": 14,
    "yt_comments": 0,
    "tiktok": "7718053159234440461",
-   "tt_views": 1338,
+   "tt_views": 1340,
    "tt_likes": 52
   },
   {
@@ -1244,7 +1244,7 @@
    "yt_likes": 19,
    "yt_comments": 2,
    "tiktok": "7718425187980446989",
-   "tt_views": 364,
+   "tt_views": 365,
    "tt_likes": 18
   },
   {
@@ -1556,8 +1556,8 @@
    "yt_likes": 37,
    "yt_comments": 2,
    "tiktok": "7713301577670348062",
-   "tt_views": 425,
-   "tt_likes": 35
+   "tt_views": 427,
+   "tt_likes": 36
   },
   {
    "name": "hill_power_ep07_sudowoodo",
@@ -1617,12 +1617,12 @@
    "posted": "2026-12-08 07:53",
    "youtube": "-8Dee1Q0Kxk",
    "privacy": "public",
-   "yt_views": 15628,
+   "yt_views": 15630,
    "yt_likes": 408,
    "yt_comments": 19,
    "tiktok": "7716944544373148959",
-   "tt_views": 503,
-   "tt_likes": 59
+   "tt_views": 507,
+   "tt_likes": 60
   }
  ]
 }
