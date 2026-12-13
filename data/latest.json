@@ -1,14 +1,18 @@
 {
- "updated": "2026-12-13T06:05:13+00:00",
+ "updated": "2026-12-13T07:05:15+00:00",
  "handle": "pokepilot2",
- "account": null,
+ "account": {
+  "followers": 1322,
+  "likes": 38500,
+  "videos": 86
+ },
  "videos": [
   {
    "id": "7718423733580467469",
    "url": "https://www.tiktok.com/@pokepilot2/video/7718423733580467469",
    "posted": "2026-12-12T14:26:53+00:00",
    "caption": "Alain vs Cynthia at the Tidal Ruins 🏆 Mega Charizard vs Dynamax Garchomp, who advances? Champions Cup, Quarterfinal: Alain (Weavile, Tyranitar, Charizard) vs Cynthia (Spiritomb, Togekiss, Garchomp). Follow + comment the matchup you want to see next 👇 #pokemon #pokemonanime #alain #cynthia #pokemonbattle",
-   "views": 730,
+   "views": 741,
    "likes": 12,
    "comments": 1,
    "shares": 0
@@ -18,7 +22,7 @@
    "url": "https://www.tiktok.com/@pokepilot2/video/7717680395889741069",
    "posted": "2026-12-10T14:21:59+00:00",
    "caption": "Ash vs Leon at the Windswept Meadow 🏆 Dynamax Pikachu vs Dynamax Charizard, who advances? Champions Cup, Quarterfinal: Ash (Pikachu, Greninja, Charizard) vs Leon (Dragapult, Aegislash, Charizard). Follow + comment the matchup you want to see next 👇 #pokemon #pokemonanime #ash #leon #pokemonbattle",
-   "views": 335,
+   "views": 336,
    "likes": 10,
    "comments": 0,
    "shares": 0
@@ -349,7 +353,7 @@
    "posted": "2026-11-02T15:05:33+00:00",
    "caption": "After 1 million simulations, here's the best team for Chimchar in Pokémon Diamond 🔥 Infernape, Luxray, Gastrodon, Drifblim, Spiritomb and Abomasnow: where to catch each one and how they take every gym, the Elite Four and Cynthia. Which starter should I do next? Follow + comment 👇 #pokemon #pokemondiamond #pokemonpearl #chimchar #infernape #pokemonteam",
    "views": 18800,
-   "likes": 1081,
+   "likes": 1082,
    "comments": 5,
    "shares": 25
   },
@@ -369,7 +373,7 @@
    "posted": "2026-11-01T15:06:15+00:00",
    "caption": "Here's the best team if you picked Piplup in Pokémon Diamond & Pearl 🐧 Empoleon, Staraptor, Roserade, Rapidash, Hippowdon and Drapion: where to catch each one, the moves, and what they hold for the League. Which starter should I do next? Follow + comment 👇 #pokemon #pokemondiamond #pokemonpearl #piplup #empoleon #pokemonteam",
    "views": 26500,
-   "likes": 1647,
+   "likes": 1649,
    "comments": 8,
    "shares": 16
   },
@@ -720,7 +724,7 @@
    "caption": "how many can you get? 4 pokémon, 2 easy, 1 hard, 1 impossible. comment your score /4 👀 #pokemon #pokemontcg #guessthepokemon #pokemonquiz #pokemonart",
    "views": 1101,
    "likes": 41,
-   "comments": 6,
+   "comments": 7,
    "shares": 2
   },
   {
@@ -790,7 +794,7 @@
    "caption": "We met at soccer camp in Larry’s van  #pokemoncardscollection #pokemoninvesting #pokemontcg #pokemoncollector #pokemonfan #pokemoncards #pokemon ",
    "views": 194700,
    "likes": 21200,
-   "comments": 105,
+   "comments": 110,
    "shares": 2468
   },
   {
