@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T06:40:01+00:00",
+ "at": "2026-12-17T07:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -18,7 +18,7 @@
   "hill": {
    "name": "GridIronCourt (Hill)",
    "subscribers": 107,
-   "views": 82253,
+   "views": 83618,
    "videos": 59,
    "analytics": false
   }
@@ -262,7 +262,7 @@
    "yt_likes": 42,
    "yt_comments": 3,
    "tiktok": "7709885134157270286",
-   "tt_views": 8038,
+   "tt_views": 8047,
    "tt_likes": 207,
    "watch_min": 679,
    "avg_watch_s": 35,
@@ -281,7 +281,7 @@
    "yt_likes": 112,
    "yt_comments": 6,
    "tiktok": "7710260526835682573",
-   "tt_views": 22200,
+   "tt_views": 22300,
    "tt_likes": 595,
    "watch_min": 2173,
    "avg_watch_s": 44,
@@ -452,7 +452,7 @@
    "yt_likes": 14,
    "yt_comments": 1,
    "tiktok": "7713656105414511886",
-   "tt_views": 4991,
+   "tt_views": 4992,
    "tt_likes": 110,
    "watch_min": 420,
    "avg_watch_s": 34,
@@ -600,11 +600,11 @@
    "posted": "2026-12-15 07:53",
    "youtube": "FZ5EZl8LkAw",
    "privacy": "public",
-   "yt_views": 1234,
+   "yt_views": 1239,
    "yt_likes": 13,
    "yt_comments": 0,
    "tiktok": "7719536427964321037",
-   "tt_views": 4330,
+   "tt_views": 4332,
    "tt_likes": 51
   },
   {
@@ -617,7 +617,7 @@
    "yt_likes": 21,
    "yt_comments": 0,
    "tiktok": "7719908109870746893",
-   "tt_views": 336,
+   "tt_views": 341,
    "tt_likes": 14
   },
   {
@@ -1333,7 +1333,7 @@
    "yt_likes": 14,
    "yt_comments": 2,
    "tiktok": "7718796932503620878",
-   "tt_views": 886,
+   "tt_views": 887,
    "tt_likes": 31,
    "watch_min": 366,
    "avg_watch_s": 27,
@@ -1618,7 +1618,7 @@
    "yt_likes": 61,
    "yt_comments": 2,
    "tiktok": "7712490728688979231",
-   "tt_views": 318,
+   "tt_views": 319,
    "tt_likes": 13
   },
   {
@@ -1770,7 +1770,7 @@
    "posted": "2026-12-15 07:53",
    "youtube": "Q2-YfLDa4rM",
    "privacy": "public",
-   "yt_views": 1364,
+   "yt_views": 1367,
    "yt_likes": 23,
    "yt_comments": 0,
    "tiktok": "7719539861958429983",
@@ -1783,8 +1783,8 @@
    "posted": "2026-12-16 07:53",
    "youtube": "2eEda3nGTJo",
    "privacy": "public",
-   "yt_views": 1418,
-   "yt_likes": 28,
+   "yt_views": 1445,
+   "yt_likes": 29,
    "yt_comments": 0,
    "tiktok": "7719912578582940959",
    "tt_views": 236,
