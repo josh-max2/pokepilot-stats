@@ -1,14 +1,18 @@
 {
- "updated": "2026-12-18T20:05:27+00:00",
+ "updated": "2026-12-18T20:36:57+00:00",
  "handle": "pokepilot.hill",
- "account": null,
+ "account": {
+  "followers": 38,
+  "likes": 1019,
+  "videos": 41
+ },
  "videos": [
   {
    "id": "7720652954289573150",
    "url": "https://www.tiktok.com/@pokepilot.hill/video/7720652954289573150",
    "posted": "2026-12-18T14:37:04+00:00",
    "caption": "Grab my Ninetales' tail and you're cursed for a thousand years. Then Giratina turned the world upside down. Ninetales grabbed its own tail to hold on. Now it's cursed. Who should grab a tail next? 👇 #pokemon #pokemonanimation #pokemonstory #pokemonmeme #fyp",
-   "views": 242,
+   "views": 248,
    "likes": 17,
    "comments": 0,
    "shares": 1
