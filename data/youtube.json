@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:40:01+00:00",
+ "at": "2026-12-18T05:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -10,15 +10,15 @@
   },
   "raids": {
    "name": "How Many to Beat?",
-   "subscribers": 66,
-   "views": 56018,
+   "subscribers": 67,
+   "views": 57026,
    "videos": 41,
    "analytics": true
   },
   "hill": {
    "name": "GridIronCourt (Hill)",
    "subscribers": 107,
-   "views": 83905,
+   "views": 85132,
    "videos": 60,
    "analytics": false
   }
@@ -206,7 +206,7 @@
    "yt_comments": 2,
    "tiktok": "7708806650769067294",
    "tt_views": 46900,
-   "tt_likes": 1707,
+   "tt_likes": 1708,
    "watch_min": 639,
    "avg_watch_s": 38,
    "avg_pct": 40.37,
@@ -262,7 +262,7 @@
    "yt_likes": 42,
    "yt_comments": 3,
    "tiktok": "7709885134157270286",
-   "tt_views": 8103,
+   "tt_views": 8109,
    "tt_likes": 210,
    "watch_min": 680,
    "avg_watch_s": 35,
@@ -372,11 +372,11 @@
    "posted": "2026-11-25 07:23",
    "youtube": "Cdik1XVzazU",
    "privacy": "public",
-   "yt_views": 1649,
+   "yt_views": 1648,
    "yt_likes": 39,
    "yt_comments": 5,
    "tiktok": "7712112032417467661",
-   "tt_views": 6436,
+   "tt_views": 6437,
    "tt_likes": 180,
    "watch_min": 828,
    "avg_watch_s": 45,
@@ -509,7 +509,7 @@
    "yt_likes": 28,
    "yt_comments": 4,
    "tiktok": "7715451351924313357",
-   "tt_views": 2961,
+   "tt_views": 2962,
    "tt_likes": 59,
    "watch_min": 563,
    "avg_watch_s": 36,
@@ -581,7 +581,7 @@
    "posted": "2026-12-14 07:23",
    "youtube": "gBkTfyl0U_8",
    "privacy": "public",
-   "yt_views": 1266,
+   "yt_views": 1265,
    "yt_likes": 17,
    "yt_comments": 0,
    "tiktok": "7719160779412458765",
@@ -604,7 +604,7 @@
    "yt_likes": 13,
    "yt_comments": 0,
    "tiktok": "7719536427964321037",
-   "tt_views": 4378,
+   "tt_views": 4380,
    "tt_likes": 51,
    "watch_min": 224,
    "avg_watch_s": 20,
@@ -623,7 +623,7 @@
    "yt_likes": 21,
    "yt_comments": 0,
    "tiktok": "7719908109870746893",
-   "tt_views": 398,
+   "tt_views": 399,
    "tt_likes": 16
   },
   {
@@ -632,12 +632,12 @@
    "posted": "2026-12-17 07:23",
    "youtube": "JPjFZzmR6lg",
    "privacy": "public",
-   "yt_views": 1268,
+   "yt_views": 1291,
    "yt_likes": 22,
    "yt_comments": 0,
    "tiktok": "7720275506217618701",
-   "tt_views": 420,
-   "tt_likes": 9
+   "tt_views": 423,
+   "tt_likes": 10
   },
   {
    "name": "quiz_d10",
@@ -934,7 +934,7 @@
    "yt_likes": 46,
    "yt_comments": 1,
    "tiktok": "7710261713848814862",
-   "tt_views": 1701,
+   "tt_views": 1702,
    "tt_likes": 35,
    "watch_min": 772,
    "avg_watch_s": 40,
@@ -1200,7 +1200,7 @@
    "yt_likes": 16,
    "yt_comments": 0,
    "tiktok": "7715457007930723598",
-   "tt_views": 906,
+   "tt_views": 907,
    "tt_likes": 31,
    "watch_min": 438,
    "avg_watch_s": 34,
@@ -1333,8 +1333,8 @@
    "yt_likes": 20,
    "yt_comments": 2,
    "tiktok": "7718425187980446989",
-   "tt_views": 482,
-   "tt_likes": 27,
+   "tt_views": 484,
+   "tt_likes": 28,
    "watch_min": 511,
    "avg_watch_s": 36,
    "avg_pct": 50.38,
@@ -1409,7 +1409,7 @@
    "yt_likes": 24,
    "yt_comments": 0,
    "tiktok": "7720281178594348301",
-   "tt_views": 819,
+   "tt_views": 830,
    "tt_likes": 37
   },
   {
@@ -1799,7 +1799,7 @@
    "yt_likes": 31,
    "yt_comments": 0,
    "tiktok": "7719171545175805214",
-   "tt_views": 291,
+   "tt_views": 292,
    "tt_likes": 21
   },
   {
@@ -1821,7 +1821,7 @@
    "posted": "2026-12-16 07:53",
    "youtube": "2eEda3nGTJo",
    "privacy": "public",
-   "yt_views": 1725,
+   "yt_views": 1738,
    "yt_likes": 31,
    "yt_comments": 0,
    "tiktok": "7719912578582940959",
@@ -1834,11 +1834,11 @@
    "posted": "2026-12-17 07:53",
    "youtube": "FM5XxP3vk8E",
    "privacy": "public",
-   "yt_views": 1032,
+   "yt_views": 1033,
    "yt_likes": 15,
    "yt_comments": 1,
    "tiktok": "7720281722499190046",
-   "tt_views": 273,
+   "tt_views": 274,
    "tt_likes": 19
   }
  ]
