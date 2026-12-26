@@ -1,17 +1,17 @@
 {
- "at": "2026-12-26T04:40:01+00:00",
+ "at": "2026-12-26T05:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
    "subscribers": 136,
-   "views": 73986,
+   "views": 72520,
    "videos": 41,
    "analytics": true
   },
   "raids": {
    "name": "How Many to Beat?",
    "subscribers": 78,
-   "views": 64640,
+   "views": 65776,
    "videos": 48,
    "analytics": true
   },
@@ -490,7 +490,7 @@
    "yt_likes": 21,
    "yt_comments": 2,
    "tiktok": "7714752647382732045",
-   "tt_views": 5971,
+   "tt_views": 5972,
    "tt_likes": 70,
    "watch_min": 715,
    "avg_watch_s": 47,
@@ -676,12 +676,12 @@
    "posted": "2026-12-21 07:23",
    "youtube": "nvwGmDg1lZo",
    "privacy": "public",
-   "yt_views": 1336,
+   "yt_views": 1337,
    "yt_likes": 22,
    "yt_comments": 0,
    "tiktok": "7721758648862592287",
    "tt_views": 65100,
-   "tt_likes": 742,
+   "tt_likes": 743,
    "watch_min": 302,
    "avg_watch_s": 19,
    "avg_pct": 79.8,
@@ -695,11 +695,11 @@
    "posted": "2026-12-22 07:23",
    "youtube": "_gTytm8204c",
    "privacy": "public",
-   "yt_views": 1632,
+   "yt_views": 1633,
    "yt_likes": 14,
    "yt_comments": 2,
    "tiktok": "7722128789156777230",
-   "tt_views": 2516,
+   "tt_views": 2521,
    "tt_likes": 44,
    "watch_min": 304,
    "avg_watch_s": 15,
@@ -733,7 +733,7 @@
    "posted": "2026-12-23 10:53",
    "youtube": "yA3K2anvFRs",
    "privacy": "public",
-   "yt_views": 1823,
+   "yt_views": 1835,
    "yt_likes": 29,
    "yt_comments": 1,
    "tiktok": "7722546859985669390",
@@ -782,7 +782,7 @@
    "yt_likes": 19,
    "yt_comments": 3,
    "tiktok": "7723242113764183309",
-   "tt_views": 5425,
+   "tt_views": 5426,
    "tt_likes": 37
   },
   {
@@ -2137,7 +2137,7 @@
    "yt_likes": 11,
    "yt_comments": 0,
    "tiktok": "7721026116932095262",
-   "tt_views": 470,
+   "tt_views": 475,
    "tt_likes": 52
   },
   {
@@ -2150,7 +2150,7 @@
    "yt_likes": 13,
    "yt_comments": 1,
    "tiktok": "7721396668293205278",
-   "tt_views": 370,
+   "tt_views": 372,
    "tt_likes": 34
   },
   {
@@ -2189,7 +2189,7 @@
    "yt_likes": 18,
    "yt_comments": 0,
    "tiktok": "7722509394188963086",
-   "tt_views": 256,
+   "tt_views": 257,
    "tt_likes": 25
   }
  ]
