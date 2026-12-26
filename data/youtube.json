@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T19:40:01+00:00",
+ "at": "2026-12-26T20:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -93,12 +93,12 @@
    "tiktok": "7706578143615733006",
    "tt_views": 12600,
    "tt_likes": 172,
-   "watch_min": 668,
+   "watch_min": 670,
    "avg_watch_s": 44,
-   "avg_pct": 45.37,
+   "avg_pct": 45.44,
    "subs_gained": 6,
    "yt_shares": 1,
-   "a_views": 1681
+   "a_views": 1682
   },
   {
    "name": "cup_r8",
@@ -169,12 +169,12 @@
    "tiktok": "7708062421922974990",
    "tt_views": 20100,
    "tt_likes": 472,
-   "watch_min": 865,
+   "watch_min": 866,
    "avg_watch_s": 37,
-   "avg_pct": 37.28,
+   "avg_pct": 37.27,
    "subs_gained": 5,
    "yt_shares": 0,
-   "a_views": 2209
+   "a_views": 2210
   },
   {
    "name": "cup_qf4",
@@ -188,12 +188,12 @@
    "tiktok": "7708432434290806030",
    "tt_views": 19600,
    "tt_likes": 484,
-   "watch_min": 935,
+   "watch_min": 937,
    "avg_watch_s": 46,
-   "avg_pct": 49.73,
+   "avg_pct": 49.77,
    "subs_gained": 3,
    "yt_shares": 0,
-   "a_views": 1934
+   "a_views": 1935
   },
   {
    "name": "cup_sf1",
@@ -226,12 +226,12 @@
    "tiktok": "7709174117118840078",
    "tt_views": 2879,
    "tt_likes": 35,
-   "watch_min": 16344,
+   "watch_min": 16350,
    "avg_watch_s": 94,
    "avg_pct": 70.27,
    "subs_gained": 11,
    "yt_shares": 2,
-   "a_views": 16324
+   "a_views": 16330
   },
   {
    "name": "cup_sf2",
@@ -264,12 +264,12 @@
    "tiktok": "7709885134157270286",
    "tt_views": 8298,
    "tt_likes": 216,
-   "watch_min": 682,
+   "watch_min": 683,
    "avg_watch_s": 35,
-   "avg_pct": 35.32,
+   "avg_pct": 35.31,
    "subs_gained": 3,
    "yt_shares": 0,
-   "a_views": 1849
+   "a_views": 1850
   },
   {
    "name": "cup_f",
@@ -281,14 +281,14 @@
    "yt_likes": 112,
    "yt_comments": 6,
    "tiktok": "7710260526835682573",
-   "tt_views": 23300,
+   "tt_views": 23400,
    "tt_likes": 623,
-   "watch_min": 2181,
+   "watch_min": 2182,
    "avg_watch_s": 43,
-   "avg_pct": 43.98,
+   "avg_pct": 43.95,
    "subs_gained": 11,
    "yt_shares": 4,
-   "a_views": 4449
+   "a_views": 4454
   },
   {
    "name": "sboss_hoenn",
@@ -304,10 +304,10 @@
    "tt_likes": 17,
    "watch_min": 27,
    "avg_watch_s": 29,
-   "avg_pct": 42.24,
+   "avg_pct": 41.65,
    "subs_gained": 0,
    "yt_shares": 1,
-   "a_views": 75
+   "a_views": 76
   },
   {
    "name": "sboss_kanto",
@@ -359,12 +359,12 @@
    "tiktok": "7711740621467159822",
    "tt_views": 858,
    "tt_likes": 28,
-   "watch_min": 539,
+   "watch_min": 541,
    "avg_watch_s": 35,
-   "avg_pct": 50.14999999999999,
+   "avg_pct": 50.2,
    "subs_gained": 4,
    "yt_shares": 0,
-   "a_views": 1610
+   "a_views": 1611
   },
   {
    "name": "ac2_qf1",
@@ -380,10 +380,10 @@
    "tt_likes": 181,
    "watch_min": 836,
    "avg_watch_s": 45,
-   "avg_pct": 47.76,
+   "avg_pct": 47.67,
    "subs_gained": 0,
    "yt_shares": 3,
-   "a_views": 1667
+   "a_views": 1672
   },
   {
    "name": "ac2_qf2",
@@ -459,7 +459,7 @@
    "avg_pct": 35.81,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1201
+   "a_views": 1202
   },
   {
    "name": "ac2_sf1",
@@ -492,12 +492,12 @@
    "tiktok": "7714752647382732045",
    "tt_views": 5975,
    "tt_likes": 70,
-   "watch_min": 715,
+   "watch_min": 716,
    "avg_watch_s": 47,
-   "avg_pct": 50.81,
+   "avg_pct": 50.78,
    "subs_gained": 4,
    "yt_shares": 0,
-   "a_views": 1431
+   "a_views": 1433
   },
   {
    "name": "ac2_f",
@@ -516,7 +516,7 @@
    "avg_pct": 36.73,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1275
+   "a_views": 1276
   },
   {
    "name": "cc_qf1",
@@ -535,7 +535,7 @@
    "avg_pct": 27.73,
    "subs_gained": 0,
    "yt_shares": 0,
-   "a_views": 372
+   "a_views": 375
   },
   {
    "name": "cc_qf2",
@@ -551,10 +551,10 @@
    "tt_likes": 14,
    "watch_min": 58,
    "avg_watch_s": 17,
-   "avg_pct": 28.88,
+   "avg_pct": 28.76,
    "subs_gained": 1,
    "yt_shares": 0,
-   "a_views": 360
+   "a_views": 364
   },
   {
    "name": "cc_qf3",
@@ -573,7 +573,7 @@
    "avg_pct": 28.01,
    "subs_gained": 0,
    "yt_shares": 1,
-   "a_views": 378
+   "a_views": 381
   },
   {
    "name": "cc_qf4",
@@ -589,10 +589,10 @@
    "tt_likes": 9,
    "watch_min": 319,
    "avg_watch_s": 24,
-   "avg_pct": 39.76,
+   "avg_pct": 39.69,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1310
+   "a_views": 1319
   },
   {
    "name": "cc_sf1",
@@ -604,14 +604,14 @@
    "yt_likes": 13,
    "yt_comments": 0,
    "tiktok": "7719536427964321037",
-   "tt_views": 4589,
+   "tt_views": 4590,
    "tt_likes": 52,
    "watch_min": 251,
    "avg_watch_s": 20,
-   "avg_pct": 34.23,
+   "avg_pct": 34.15,
    "subs_gained": 0,
    "yt_shares": 0,
-   "a_views": 1328
+   "a_views": 1334
   },
   {
    "name": "cc_sf2",
@@ -625,12 +625,12 @@
    "tiktok": "7719908109870746893",
    "tt_views": 603,
    "tt_likes": 18,
-   "watch_min": 441,
+   "watch_min": 443,
    "avg_watch_s": 29,
-   "avg_pct": 48.31,
+   "avg_pct": 48.19,
    "subs_gained": 4,
    "yt_shares": 0,
-   "a_views": 1360
+   "a_views": 1370
   },
   {
    "name": "cc_f",
@@ -642,14 +642,14 @@
    "yt_likes": 25,
    "yt_comments": 0,
    "tiktok": "7720275506217618701",
-   "tt_views": 778,
+   "tt_views": 779,
    "tt_likes": 27,
-   "watch_min": 434,
-   "avg_watch_s": 26,
-   "avg_pct": 39.47,
+   "watch_min": 435,
+   "avg_watch_s": 25,
+   "avg_pct": 39.33,
    "subs_gained": 4,
    "yt_shares": 0,
-   "a_views": 1503
+   "a_views": 1521
   },
   {
    "name": "lc2_qf1",
@@ -663,12 +663,12 @@
    "tiktok": "7720648464278818062",
    "tt_views": 961,
    "tt_likes": 23,
-   "watch_min": 475,
+   "watch_min": 482,
    "avg_watch_s": 31,
-   "avg_pct": 53.27,
+   "avg_pct": 53.17000000000001,
    "subs_gained": 3,
    "yt_shares": 0,
-   "a_views": 1504
+   "a_views": 1526
   },
   {
    "name": "main_fold_eevee",
@@ -680,14 +680,14 @@
    "yt_likes": 22,
    "yt_comments": 0,
    "tiktok": "7721758648862592287",
-   "tt_views": 70900,
-   "tt_likes": 811,
-   "watch_min": 302,
+   "tt_views": 71500,
+   "tt_likes": 817,
+   "watch_min": 311,
    "avg_watch_s": 19,
-   "avg_pct": 79.74,
+   "avg_pct": 79.94,
    "subs_gained": 1,
    "yt_shares": 0,
-   "a_views": 1295
+   "a_views": 1327
   },
   {
    "name": "main_fold_arcanine",
@@ -699,14 +699,14 @@
    "yt_likes": 14,
    "yt_comments": 2,
    "tiktok": "7722128789156777230",
-   "tt_views": 2551,
+   "tt_views": 2554,
    "tt_likes": 44,
-   "watch_min": 304,
+   "watch_min": 318,
    "avg_watch_s": 15,
-   "avg_pct": 82.62,
+   "avg_pct": 82.33,
    "subs_gained": 1,
    "yt_shares": 0,
-   "a_views": 1545
+   "a_views": 1626
   },
   {
    "name": "main_fold_pikachu",
@@ -718,14 +718,14 @@
    "yt_likes": 35,
    "yt_comments": 3,
    "tiktok": "7722502101061946637",
-   "tt_views": 1297,
+   "tt_views": 1301,
    "tt_likes": 22,
-   "watch_min": 285,
-   "avg_watch_s": 18,
-   "avg_pct": 86.05,
-   "subs_gained": 0,
+   "watch_min": 330,
+   "avg_watch_s": 19,
+   "avg_pct": 86.39,
+   "subs_gained": 1,
    "yt_shares": 0,
-   "a_views": 1225
+   "a_views": 1412
   },
   {
    "name": "main_fold_piplup",
@@ -737,14 +737,14 @@
    "yt_likes": 29,
    "yt_comments": 1,
    "tiktok": "7722546859985669390",
-   "tt_views": 5856,
+   "tt_views": 5858,
    "tt_likes": 38,
-   "watch_min": 272,
+   "watch_min": 372,
    "avg_watch_s": 18,
-   "avg_pct": 81.95,
+   "avg_pct": 84.13,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1263
+   "a_views": 1712
   },
   {
    "name": "main_fold_bulbasaur",
@@ -756,8 +756,14 @@
    "yt_likes": 39,
    "yt_comments": 1,
    "tiktok": "7722871295607622926",
-   "tt_views": 687,
-   "tt_likes": 13
+   "tt_views": 688,
+   "tt_likes": 13,
+   "watch_min": 344,
+   "avg_watch_s": 17,
+   "avg_pct": 81,
+   "subs_gained": 1,
+   "yt_shares": 0,
+   "a_views": 1571
   },
   {
    "name": "main_fold_blastoise",
@@ -765,12 +771,18 @@
    "posted": "2026-12-24 10:23",
    "youtube": "o_nMIOUDmA0",
    "privacy": "public",
-   "yt_views": 1578,
-   "yt_likes": 29,
+   "yt_views": 1585,
+   "yt_likes": 30,
    "yt_comments": 0,
    "tiktok": "7722919512097426702",
-   "tt_views": 672,
-   "tt_likes": 14
+   "tt_views": 674,
+   "tt_likes": 14,
+   "watch_min": 379,
+   "avg_watch_s": 22,
+   "avg_pct": 88.03,
+   "subs_gained": 2,
+   "yt_shares": 0,
+   "a_views": 1429
   },
   {
    "name": "main_fold_totodile",
@@ -782,7 +794,7 @@
    "yt_likes": 21,
    "yt_comments": 3,
    "tiktok": "7723242113764183309",
-   "tt_views": 5526,
+   "tt_views": 5533,
    "tt_likes": 37
   },
   {
@@ -795,7 +807,7 @@
    "yt_likes": 7,
    "yt_comments": 1,
    "tiktok": "7723616436723256607",
-   "tt_views": 343,
+   "tt_views": 348,
    "tt_likes": 4
   },
   {
@@ -804,12 +816,12 @@
    "posted": "2026-12-26 10:23",
    "youtube": "ToVamj-KMDU",
    "privacy": "public",
-   "yt_views": 752,
+   "yt_views": 1030,
    "yt_likes": 12,
    "yt_comments": 1,
    "tiktok": "7723661343215144206",
-   "tt_views": 294,
-   "tt_likes": 12
+   "tt_views": 330,
+   "tt_likes": 14
   },
   {
    "name": "quiz_d10",
@@ -937,12 +949,12 @@
    "tiktok": "7708151660996005133",
    "tt_views": 377,
    "tt_likes": 5,
-   "watch_min": 225,
+   "watch_min": 226,
    "avg_watch_s": 24,
-   "avg_pct": 51.38,
+   "avg_pct": 51.35000000000001,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1343
+   "a_views": 1345
   },
   {
    "name": "quiz_d19",
@@ -1298,12 +1310,12 @@
    "tiktok": "7713969767400590605",
    "tt_views": 654,
    "tt_likes": 16,
-   "watch_min": 315,
+   "watch_min": 316,
    "avg_watch_s": 28,
-   "avg_pct": 39.92,
+   "avg_pct": 40,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1035
+   "a_views": 1036
   },
   {
    "name": "quiz_d43",
@@ -1607,7 +1619,7 @@
    "avg_pct": 67.1,
    "subs_gained": 3,
    "yt_shares": 0,
-   "a_views": 1133
+   "a_views": 1134
   },
   {
    "name": "quiz_d58",
@@ -1621,12 +1633,12 @@
    "tiktok": "7721022380595793165",
    "tt_views": 1517,
    "tt_likes": 51,
-   "watch_min": 351,
+   "watch_min": 352,
    "avg_watch_s": 32,
-   "avg_pct": 46.04,
+   "avg_pct": 46.02,
    "subs_gained": 1,
    "yt_shares": 0,
-   "a_views": 1074
+   "a_views": 1076
   },
   {
    "name": "quiz_d59",
@@ -1640,12 +1652,12 @@
    "tiktok": "7721391679541906701",
    "tt_views": 246,
    "tt_likes": 10,
-   "watch_min": 495,
+   "watch_min": 497,
    "avg_watch_s": 27,
-   "avg_pct": 71.88,
+   "avg_pct": 71.8,
    "subs_gained": 2,
    "yt_shares": 1,
-   "a_views": 1597
+   "a_views": 1603
   },
   {
    "name": "quiz_d61",
@@ -1659,12 +1671,12 @@
    "tiktok": "7722133996141858061",
    "tt_views": 218,
    "tt_likes": 2,
-   "watch_min": 312,
+   "watch_min": 321,
    "avg_watch_s": 22,
-   "avg_pct": 71.79,
+   "avg_pct": 72.17,
    "subs_gained": 0,
    "yt_shares": 1,
-   "a_views": 1173
+   "a_views": 1200
   },
   {
    "name": "quiz_d62",
@@ -1678,12 +1690,12 @@
    "tiktok": "7722506055812484366",
    "tt_views": 389,
    "tt_likes": 24,
-   "watch_min": 407,
-   "avg_watch_s": 35,
-   "avg_pct": 50.67,
+   "watch_min": 413,
+   "avg_watch_s": 36,
+   "avg_pct": 50.81,
    "subs_gained": 2,
    "yt_shares": 0,
-   "a_views": 1055
+   "a_views": 1069
   },
   {
    "name": "quiz_d73",
@@ -1696,7 +1708,13 @@
    "yt_comments": 2,
    "tiktok": "7722879768760241422",
    "tt_views": 389,
-   "tt_likes": 26
+   "tt_likes": 26,
+   "watch_min": 559,
+   "avg_watch_s": 38,
+   "avg_pct": 54.58,
+   "subs_gained": 1,
+   "yt_shares": 0,
+   "a_views": 1345
   },
   {
    "name": "quiz_d64",
@@ -1704,7 +1722,7 @@
    "posted": "2026-12-25 07:53",
    "youtube": "hqHpOhLluSI",
    "privacy": "public",
-   "yt_views": 1159,
+   "yt_views": 1170,
    "yt_likes": 33,
    "yt_comments": 1,
    "tiktok": "7723247452060503310",
@@ -1717,11 +1735,11 @@
    "posted": "2026-12-26 07:53",
    "youtube": "xCYT8h1X-34",
    "privacy": "public",
-   "yt_views": 1039,
-   "yt_likes": 17,
+   "yt_views": 1044,
+   "yt_likes": 18,
    "yt_comments": 1,
    "tiktok": "7723619149901073678",
-   "tt_views": 296,
+   "tt_views": 303,
    "tt_likes": 24
   },
   {
@@ -2020,7 +2038,7 @@
    "yt_likes": 697,
    "yt_comments": 20,
    "tiktok": "7713232948425805086",
-   "tt_views": 540,
+   "tt_views": 541,
    "tt_likes": 58
   },
   {
@@ -2241,7 +2259,7 @@
    "yt_likes": 17,
    "yt_comments": 0,
    "tiktok": "7723620109301894431",
-   "tt_views": 246,
+   "tt_views": 247,
    "tt_likes": 19
   }
  ]
