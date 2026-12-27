@@ -1,17 +1,17 @@
 {
- "at": "2026-12-27T04:40:01+00:00",
+ "at": "2026-12-27T05:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
    "subscribers": 137,
-   "views": 74310,
+   "views": 76992,
    "videos": 43,
    "analytics": true
   },
   "raids": {
    "name": "How Many to Beat?",
    "subscribers": 79,
-   "views": 65869,
+   "views": 66989,
    "videos": 49,
    "analytics": true
   },
@@ -34,7 +34,7 @@
    "yt_likes": 34,
    "yt_comments": 2,
    "tiktok": "7705462533607427341",
-   "tt_views": 5223,
+   "tt_views": 5224,
    "tt_likes": 94,
    "watch_min": 551,
    "avg_watch_s": 39,
@@ -53,7 +53,7 @@
    "yt_likes": 41,
    "yt_comments": 2,
    "tiktok": "7705835004332494094",
-   "tt_views": 2970,
+   "tt_views": 2971,
    "tt_likes": 50,
    "watch_min": 765,
    "avg_watch_s": 43,
@@ -244,7 +244,7 @@
    "yt_comments": 0,
    "tiktok": "7709565972096617741",
    "tt_views": 18400,
-   "tt_likes": 350,
+   "tt_likes": 351,
    "watch_min": 748,
    "avg_watch_s": 41,
    "avg_pct": 41.75,
@@ -509,7 +509,7 @@
    "yt_likes": 28,
    "yt_comments": 4,
    "tiktok": "7715451351924313357",
-   "tt_views": 3036,
+   "tt_views": 3037,
    "tt_likes": 59,
    "watch_min": 567,
    "avg_watch_s": 36,
@@ -680,8 +680,8 @@
    "yt_likes": 22,
    "yt_comments": 0,
    "tiktok": "7721758648862592287",
-   "tt_views": 73700,
-   "tt_likes": 845,
+   "tt_views": 73800,
+   "tt_likes": 846,
    "watch_min": 311,
    "avg_watch_s": 19,
    "avg_pct": 79.96,
@@ -699,7 +699,7 @@
    "yt_likes": 14,
    "yt_comments": 2,
    "tiktok": "7722128789156777230",
-   "tt_views": 2565,
+   "tt_views": 2566,
    "tt_likes": 44,
    "watch_min": 315,
    "avg_watch_s": 15,
@@ -737,7 +737,7 @@
    "yt_likes": 30,
    "yt_comments": 1,
    "tiktok": "7722546859985669390",
-   "tt_views": 5867,
+   "tt_views": 5870,
    "tt_likes": 38,
    "watch_min": 372,
    "avg_watch_s": 18,
@@ -753,7 +753,7 @@
    "youtube": "8N2bZm3cTcI",
    "privacy": "public",
    "yt_views": 1835,
-   "yt_likes": 39,
+   "yt_likes": 40,
    "yt_comments": 1,
    "tiktok": "7722871295607622926",
    "tt_views": 700,
@@ -803,11 +803,11 @@
    "posted": "2026-12-26 07:23",
    "youtube": "MLcYLiOx2QY",
    "privacy": "public",
-   "yt_views": 1288,
+   "yt_views": 1307,
    "yt_likes": 8,
    "yt_comments": 1,
    "tiktok": "7723616436723256607",
-   "tt_views": 384,
+   "tt_views": 385,
    "tt_likes": 4
   },
   {
@@ -816,11 +816,11 @@
    "posted": "2026-12-26 10:23",
    "youtube": "ToVamj-KMDU",
    "privacy": "public",
-   "yt_views": 1106,
-   "yt_likes": 15,
+   "yt_views": 1155,
+   "yt_likes": 16,
    "yt_comments": 1,
    "tiktok": "7723661343215144206",
-   "tt_views": 485,
+   "tt_views": 490,
    "tt_likes": 14
   },
   {
@@ -1722,7 +1722,7 @@
    "posted": "2026-12-25 07:53",
    "youtube": "hqHpOhLluSI",
    "privacy": "public",
-   "yt_views": 1183,
+   "yt_views": 1193,
    "yt_likes": 34,
    "yt_comments": 1,
    "tiktok": "7723247452060503310",
@@ -1735,11 +1735,11 @@
    "posted": "2026-12-26 07:53",
    "youtube": "xCYT8h1X-34",
    "privacy": "public",
-   "yt_views": 1072,
+   "yt_views": 1082,
    "yt_likes": 19,
    "yt_comments": 1,
    "tiktok": "7723619149901073678",
-   "tt_views": 317,
+   "tt_views": 318,
    "tt_likes": 25
   },
   {
@@ -1765,8 +1765,8 @@
    "yt_likes": 29,
    "yt_comments": 0,
    "tiktok": "7706265327784480031",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 322,
+   "tt_likes": 9
   },
   {
    "name": "hill_raids_ep6",
@@ -1804,8 +1804,8 @@
    "yt_likes": 4,
    "yt_comments": 0,
    "tiktok": "7707343187760680222",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 316,
+   "tt_likes": 13
   },
   {
    "name": "hill_day9",
@@ -1830,8 +1830,8 @@
    "yt_likes": 22,
    "yt_comments": 3,
    "tiktok": "7708108335039384863",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 370,
+   "tt_likes": 9
   },
   {
    "name": "hill_day10",
@@ -1843,8 +1843,8 @@
    "yt_likes": 44,
    "yt_comments": 5,
    "tiktok": "7708455576719691039",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 482,
+   "tt_likes": 18
   },
   {
    "name": "hill_day11",
@@ -1856,8 +1856,8 @@
    "yt_likes": 15,
    "yt_comments": 1,
    "tiktok": "7708826559485889805",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 372,
+   "tt_likes": 13
   },
   {
    "name": "hill_doubles1",
@@ -1869,8 +1869,8 @@
    "yt_likes": 14,
    "yt_comments": 1,
    "tiktok": "7709198006528134430",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 66,
+   "tt_likes": 2
   },
   {
    "name": "hill_day12",
@@ -1882,8 +1882,8 @@
    "yt_likes": 24,
    "yt_comments": 0,
    "tiktok": "7709526172635352350",
-   "tt_views": 0,
-   "tt_likes": 0
+   "tt_views": 642,
+   "tt_likes": 38
   },
   {
    "name": "hill_day13",
@@ -2255,7 +2255,7 @@
    "posted": "2026-12-26 07:53",
    "youtube": "NP7dDlSixB4",
    "privacy": "public",
-   "yt_views": 1163,
+   "yt_views": 1206,
    "yt_likes": 21,
    "yt_comments": 0,
    "tiktok": "7723620109301894431",
