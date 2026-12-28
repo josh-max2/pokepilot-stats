@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T13:40:02+00:00",
+ "at": "2026-12-28T14:40:02+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
-   "subscribers": 143,
-   "views": 79964,
-   "videos": 45,
+   "subscribers": 144,
+   "views": 80145,
+   "videos": 46,
    "analytics": true
   },
   "raids": {
@@ -17,8 +17,8 @@
   },
   "hill": {
    "name": "GridIronCourt (Hill)",
-   "subscribers": 110,
-   "views": 96018,
+   "subscribers": 111,
+   "views": 96118,
    "videos": 68,
    "analytics": false
   }
@@ -771,7 +771,7 @@
    "posted": "2026-12-24 10:23",
    "youtube": "o_nMIOUDmA0",
    "privacy": "public",
-   "yt_views": 1653,
+   "yt_views": 1654,
    "yt_likes": 32,
    "yt_comments": 0,
    "tiktok": "7722919512097426702",
@@ -790,11 +790,11 @@
    "posted": "2026-12-25 07:23",
    "youtube": "wvwHtBmdorc",
    "privacy": "public",
-   "yt_views": 1480,
-   "yt_likes": 29,
+   "yt_views": 1485,
+   "yt_likes": 31,
    "yt_comments": 3,
    "tiktok": "7723242113764183309",
-   "tt_views": 5601,
+   "tt_views": 5603,
    "tt_likes": 38,
    "watch_min": 287,
    "avg_watch_s": 19,
@@ -835,11 +835,11 @@
    "posted": "2026-12-27 07:23",
    "youtube": "VBXTvtL6C8w",
    "privacy": "public",
-   "yt_views": 1192,
+   "yt_views": 1197,
    "yt_likes": 11,
    "yt_comments": 2,
    "tiktok": "7723984642818215181",
-   "tt_views": 601,
+   "tt_views": 610,
    "tt_likes": 13
   },
   {
@@ -852,8 +852,21 @@
    "yt_likes": 17,
    "yt_comments": 1,
    "tiktok": "7724032396428856589",
-   "tt_views": 863,
+   "tt_views": 902,
    "tt_likes": 8
+  },
+  {
+   "name": "main_fold_swampert",
+   "slot": "pokepilot2",
+   "posted": "2026-12-28 07:23",
+   "youtube": "5ytfuLzpxLE",
+   "privacy": "public",
+   "yt_views": 171,
+   "yt_likes": 2,
+   "yt_comments": 0,
+   "tiktok": "7724358335511710989",
+   "tt_views": null,
+   "tt_likes": null
   },
   {
    "name": "quiz_d10",
@@ -1735,7 +1748,7 @@
    "posted": "2026-12-24 07:53",
    "youtube": "1_tDjsN2YE8",
    "privacy": "public",
-   "yt_views": 1467,
+   "yt_views": 1469,
    "yt_likes": 38,
    "yt_comments": 2,
    "tiktok": "7722879768760241422",
@@ -1754,8 +1767,8 @@
    "posted": "2026-12-25 07:53",
    "youtube": "hqHpOhLluSI",
    "privacy": "public",
-   "yt_views": 1255,
-   "yt_likes": 40,
+   "yt_views": 1258,
+   "yt_likes": 39,
    "yt_comments": 1,
    "tiktok": "7723247452060503310",
    "tt_views": 373,
@@ -1773,7 +1786,7 @@
    "posted": "2026-12-26 07:53",
    "youtube": "xCYT8h1X-34",
    "privacy": "public",
-   "yt_views": 1107,
+   "yt_views": 1110,
    "yt_likes": 21,
    "yt_comments": 1,
    "tiktok": "7723619149901073678",
@@ -2076,7 +2089,7 @@
    "yt_likes": 2,
    "yt_comments": 1,
    "tiktok": "7712932635055574302",
-   "tt_views": 443,
+   "tt_views": 445,
    "tt_likes": 32
   },
   {
@@ -2284,8 +2297,8 @@
    "yt_likes": 3,
    "yt_comments": 0,
    "tiktok": "7722137327425965343",
-   "tt_views": 367,
-   "tt_likes": 37
+   "tt_views": 371,
+   "tt_likes": 38
   },
   {
    "name": "hill_power_ep19_arcanine",
@@ -2319,7 +2332,7 @@
    "posted": "2026-12-27 07:53",
    "youtube": "lykU9kwJd7s",
    "privacy": "public",
-   "yt_views": 1316,
+   "yt_views": 1330,
    "yt_likes": 24,
    "yt_comments": 2,
    "tiktok": "7723993297869425951",
