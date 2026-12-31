@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T08:40:01+00:00",
+ "at": "2026-12-31T09:40:01+00:00",
  "channels": {
   "pokepilot2": {
    "name": "Battle Sim",
@@ -17,7 +17,7 @@
   },
   "hill": {
    "name": "GridIronCourt (Hill)",
-   "subscribers": 116,
+   "subscribers": 117,
    "views": 100027,
    "videos": 71,
    "analytics": false
@@ -372,7 +372,7 @@
    "posted": "2026-11-25 07:23",
    "youtube": "Cdik1XVzazU",
    "privacy": "public",
-   "yt_views": 1678,
+   "yt_views": 1680,
    "yt_likes": 39,
    "yt_comments": 5,
    "tiktok": "7712112032417467661",
@@ -904,7 +904,7 @@
    "posted": "2026-12-28 10:23",
    "youtube": "1zPrAyAWO4U",
    "privacy": "public",
-   "yt_views": 2500,
+   "yt_views": 2508,
    "yt_likes": 29,
    "yt_comments": 1,
    "tiktok": "7724402678490500366",
@@ -928,7 +928,7 @@
    "yt_comments": 2,
    "tiktok": "7724729703960988942",
    "tt_views": 11500,
-   "tt_likes": 97
+   "tt_likes": 98
   },
   {
    "name": "main_fold_breloom",
@@ -949,11 +949,11 @@
    "posted": "2026-12-30 07:23",
    "youtube": "Mrr8Ysdi_Js",
    "privacy": "public",
-   "yt_views": 1300,
-   "yt_likes": 13,
+   "yt_views": 1310,
+   "yt_likes": 14,
    "yt_comments": 0,
    "tiktok": "7725099504088780046",
-   "tt_views": 933,
+   "tt_views": 943,
    "tt_likes": 20
   },
   {
@@ -966,7 +966,7 @@
    "yt_likes": 9,
    "yt_comments": 0,
    "tiktok": "7725147295200677134",
-   "tt_views": 409,
+   "tt_views": 413,
    "tt_likes": 9
   },
   {
@@ -2503,8 +2503,8 @@
    "posted": "2026-12-28 07:53",
    "youtube": "_6a6_yjAYUE",
    "privacy": "public",
-   "yt_views": 1288,
-   "yt_likes": 11,
+   "yt_views": 1289,
+   "yt_likes": 12,
    "yt_comments": 1,
    "tiktok": "7724364440971332894",
    "tt_views": 289,
@@ -2529,7 +2529,7 @@
    "posted": "2026-12-30 07:53",
    "youtube": "MtoUy0IEpKM",
    "privacy": "public",
-   "yt_views": 1145,
+   "yt_views": 1158,
    "yt_likes": 13,
    "yt_comments": 1,
    "tiktok": "7725105374696672543",
