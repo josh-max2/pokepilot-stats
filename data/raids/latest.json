@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T08:05:13+00:00",
+ "updated": "2027-01-02T09:05:13+00:00",
  "handle": "pokepilot.raids",
- "account": null,
+ "account": {
+  "followers": 46,
+  "likes": 1967,
+  "videos": 68
+ },
  "videos": [
   {
    "id": "7725846107024018701",
